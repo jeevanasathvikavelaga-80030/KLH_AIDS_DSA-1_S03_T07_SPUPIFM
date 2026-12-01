@@ -2,7 +2,7 @@
 
 **Course:** Data Structures and Algorithms – 1 (26SC1203E)
 
-**Team No:** KLH/DSA-1/S03/T21
+**Team No:** KLH/DSA-1/S03/T7
 
 **Team Members:**
 
